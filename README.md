@@ -131,6 +131,14 @@ Updated Portfolio/
 * Commit `backend/.env.example` as a template, but never commit `backend/.env` or paste secret values into source files.
 * If a secret has ever been committed or shared, rotate it; adding it to `.gitignore` does not remove it from Git history.
 
+### Vercel Services Deployment
+* Import the repository with its root directory set to the repository root so Vercel reads `vercel.json`.
+* The `frontend` service serves all non-API paths; the `backend` service receives `/api/*`.
+* Add `MONGODB_URI`, `ADMIN_USERNAME`, `ADMIN_PASSWORD`, and `ADMIN_SESSION_SECRET` in Vercel project environment settings. Without MongoDB, the in-memory fallback is not persistent across serverless invocations.
+* Add `GEMINI_API_KEY` or `OPENAI_API_KEY` for open-ended AI responses. SMTP variables are optional and only needed for automatic contact email delivery.
+* No service binding is configured: browser requests use the same-domain `/api` rewrite, and the backend has no server-side calls to another project service.
+* For local multi-service testing, use `npx vercel@latest dev` (Vercel CLI 47.0.5 or later).
+
 ### Prerequisites
 * **Node.js** v18+ installed.
 * **MongoDB** (optional for persistent storage; without it, the API uses in-memory fallback data).
