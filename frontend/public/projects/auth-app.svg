@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="55%" stop-color="#131638"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 260) rotate(90) scale(220)">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="880" cy="260" r="240" fill="url(#glow)"/>
+  <g opacity="0.06" stroke="#fff">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200"/>
+    <path d="M200 0V675M400 0V675M600 0V675M800 0V675M1000 0V675"/>
+  </g>
+  <rect x="88" y="84" width="1024" height="507" rx="28" fill="#0c1124" fill-opacity="0.9" stroke="#818cf8" stroke-opacity="0.3" stroke-width="2"/>
+  <rect x="130" y="126" width="275" height="36" rx="18" fill="#1b1e49" stroke="#818cf8" stroke-opacity="0.45"/>
+  <circle cx="154" cy="144" r="6" fill="#34d399"/>
+  <text x="170" y="149" fill="#c7d2fe" font-family="system-ui, sans-serif" font-size="15" font-weight="600">HTTP-Only JWT &amp; OAuth 2.0</text>
+  <text x="130" y="238" fill="#ffffff" font-family="system-ui, sans-serif" font-size="60" font-weight="800">AuthApp</text>
+  <text x="130" y="284" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="22" font-weight="500">Full-Stack Authentication &amp; Profile Manager</text>
+  <g transform="translate(130 326)" font-family="monospace" font-size="16">
+    <rect width="510" height="46" rx="12" fill="#070b18" stroke="#38bdf8" stroke-opacity="0.3"/>
+    <text x="20" y="29" fill="#7dd3fc">POST /api/auth/login  •  200 OK (auth_token)</text>
+    <rect y="60" width="510" height="46" rx="12" fill="#070b18" stroke="#a855f7" stroke-opacity="0.3"/>
+    <text x="20" y="89" fill="#d8b4fe">GET  /api/auth/google &amp; github  •  OAuth2</text>
+    <rect y="120" width="510" height="46" rx="12" fill="#070b18" stroke="#34d399" stroke-opacity="0.3"/>
+    <text x="20" y="149" fill="#6ee7b7">PATCH /api/profile  •  Cloudinary Avatar</text>
+  </g>
+  <g transform="translate(765 185)">
+    <rect width="280" height="295" rx="24" fill="#080c19" stroke="#818cf8" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M140 48L210 78V142C210 189 179 229 140 245C101 229 70 189 70 142V78L140 48Z" fill="#1e1b4b" stroke="#38bdf8" stroke-width="4"/>
+    <path d="M114 146L132 164L168 126" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="58" y="274" fill="#cbd5e1" font-family="monospace" font-size="15" font-weight="700">6-DIGIT OTP • BCRYPT</text>
+  </g>
+</svg>
